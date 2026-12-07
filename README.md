@@ -196,3 +196,9 @@ Also there are some things that could be fixed / improved inside the sheet, such
  - Give more clarity to students to be able to see their current checklist progress on the different assignements / have a script that automatically uploads the current assignmeent progress for the different labs and such
 
 ### Changes made from self-reflection
+
+## AI Usage
+
+Yes, AI was used to help with the accesibility features (generating alt text, adding presentation notes for every slide and things like that), I did use AI to help recreate figures as SVGs (there are no generated images, all of them are from the sources linked underneath them.), I recreated images that I deemed recreateable to have a higher resolution, SVG version of the figure; however, all the content, slides, are either derived from Dan Block's lectures / excises, or my own.
+
+AI was used to proof read, and correct any potential mistakes that I made through the process.
